@@ -1,0 +1,13 @@
+.student {
+  border: 2px solid black;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 5px;
+  background-color: #fc4545;
+  box-shadow: 2px 2px 8px rgba(69, 16, 16, 0.8);
+  width: 200px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  color: #ffffff;
+  display: inline-block;
+}

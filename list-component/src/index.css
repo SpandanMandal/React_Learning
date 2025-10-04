@@ -1,0 +1,18 @@
+*{
+    box-sizing: border-box;
+}
+
+.list-category{
+    margin: 0 10px 0px 10px;
+    padding: 10px;
+    color: blueviolet;
+    background-color: bisque;
+    text-align: center;
+}
+
+.list-items{
+    margin:  0 10px 10px 10px;
+    padding: 10px 0 10px 30px;
+    color: azure;
+    background-color: brown;
+}
